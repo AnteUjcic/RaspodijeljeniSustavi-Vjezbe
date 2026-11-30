@@ -1,0 +1,8 @@
+# Lozinka iz registracije
+aujcic@unipu.hr
+QOAEVO
+
+# Python
+.venv/
+__pycache__/
+*.pyc
